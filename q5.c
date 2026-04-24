@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <cs50.h>
+char grade(int marks)
+{
+    if (marks >= 80 && marks <= 100)
+        return 'A';
+    else if (marks >= 70)
+        return 'B';
+    else if (marks >= 60)
+        return 'C';
+    else if (marks >= 50)
+        return 'D';
+    else
+        return 'F';
+}
+
+int main()
+{
+    int marks= get_int("Enter marks: ");
+
+
+    printf("Grade = %c\n", grade(marks));
+
+    return 0;
+}
